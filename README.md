@@ -8,7 +8,7 @@ This project demonstrates fundamental data exploration and visualization in R us
 - Created multiple visualizations using ggplot2
 - Applied data visualization best practices with labels, themes, and categorical variables to improve readability and presentation.
 
-#Technologies
+# Technologies
 - R
 - ggplot2
 - tidyverse
